@@ -14,4 +14,15 @@ $ python --version
 # 下载命令
 wget 
 curl
+wget https://download.jetbrains.8686c.com/cpp/CLion-2016.2.2.tar.gz // 下载资源
 
+# 查找文件
+find . -name *.txt
+
+
+#快捷方式路径
+/usr/share/applications/
+
+# ssh远程登陆
+ssh name@remoteserver -p 2222
+sudo scp -p 22322 rdadmin@172.16.99.189:/home/rdadmin/bin/repo .

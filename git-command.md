@@ -16,5 +16,11 @@ git add . 或者 git add xxx.java
 git commit （跳转的添加提交记录的页面）或者git commit -m "init xxx" 直接提交
 git push origin master 有些情况是git push origin HEAD:refs/for/master
 
+# merge
+git merge dev // 将dev分支合并到当前分支
+
+# git 模板
+git config --global commit.template /home/weihong/doc/template/phicomm-template
+
 
 **回退命令**
