@@ -22,3 +22,7 @@ classloader分析
 http://blog.csdn.net/u014763302/article/details/51591159
 
 https://www.cnblogs.com/andy-loong/p/6800368.html
+
+
+# apk
+apk 打包  安装  运行

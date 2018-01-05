@@ -17,7 +17,48 @@ Android Studio -> Monitors -> Memory
 
 # 使用eventbus是出现has no public methods called onEvent
 需要保证onEvent不混淆
-
 -keepclassmembers  class com.phicomm.rungroup.im.conversation.ConversationActivity {
      public void onEvent*(**);
 }
+
+# RelativeLayout或者ConstraintLayout资源找不到问题
+
+``` java
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+   // 第一个 
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingBottom="1dp"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="11111" />
+   // 第二个 
+    <TextView
+        android:id="@+id/text3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:text="3333"
+        app:layout_constraintTop_toBottomOf="@+id/text2" />
+    // 第三个
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="44dp"
+        android:text="2222"
+        app:layout_constraintTop_toBottomOf="@id/text1" />
+
+</android.support.constraint.ConstraintLayout>
+```
+在第二个TextView中layout_constraintTop_toBottomOf的值需要写成带有“+”号的资源，否则可能出先找不到资源的情况
+在第三个TextView中layout_constraintTop_toBottomOf的值可以省掉“+”号，在它上面已经定义了
+
+
+
+
