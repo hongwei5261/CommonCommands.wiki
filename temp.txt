@@ -44,7 +44,6 @@ https://github.com/sealtalk/sealtalk-android.git
 优化要用实际数据说话，借助测试工具进行检测（如：网易的Emmagee、腾讯的GT和APT，科大讯飞的iTest，Google的Battery Historian）
 
 
-数据库支持切换多账户时，不删除数据库
 目前插入数据库为一条一条插入，修改为批量插入
 
 
@@ -52,5 +51,39 @@ https://github.com/sealtalk/sealtalk-android.git
 GroupNotificationMessageItemProvider 提供系统灰色消息 rc_item_group_information_notification_message.xml  具体实现也可以自定义
 
 
+public static final String ROUTER_REFRESH_GROUP_USER_CACHE = "refresh_group_user_cache";
 
+
+
+目前使用融云的版本群聊通知开关是打开的
+我们有个需求是默认群聊通知关闭，是否有对默认值修改的接口
+
+另外RongIM.getInstance().setConversationNotificationStatus这个接口只能修改已经存在的群
+
+关于版本，我使用了github里面的imkit和imlib，这个是否需要替换
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+public void setNotificationQuietHours(final String startTime, final int spanMinutes, RongIMClient.OperationCallback callback) {
+        if(!TextUtils.isEmpty(startTime) && spanMinutes > 0 && spanMinutes < 1440) {
+                              ......
+        } else {
+            RLog.e("RongIMClient", "startTime, spanMinutes 或 spanMinutes 参数异常。");
+            if(callback != null) {
+                callback.onError(RongIMClient.ErrorCode.PARAMETER_ERROR);
+            }
+
+        }
+    }
 

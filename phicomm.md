@@ -21,7 +21,12 @@ http://172.17.193.108/workspace/myWorkspace.do?projectId=1#256
 Email:wei.hong@phicomm.com
 密码:ilCG74@$
 
-# 共享资源
+# 血压计swagger
+https://test.phicomm.com:20010/blood-pressure-meter/swagger/login 
+admin 
+496144104e4e9cae6b0b04b4555f5798
+
+# 共享资源"IMInit"
 \\172.17.191.114\smart home\产品创新平台\智能硬件产品线\产品中心\
 文件管理connect to server
 wei.hong
@@ -43,6 +48,39 @@ ssh://gerrit/phicomm/MeLauncher
 gitserver:phicomm/Run-Group
 gerrit:SmartHealthApp
 ssh://gerrit/phicomm/zeroscreen
+
+
+
+
+http://bug.feixun.com.cn:8090/pages/viewpage.action?pageId=20646386
+http://172.16.99.44:8080/#/dashboard/self
+https://mail.phicomm.com/owa/#path=/mail
+https://oa.phicomm.com/main/index.action?locale=zh_CN
+https://oasc.phicomm.com/main/index.action#
+http://bug.feixun.com.cn/browse/CN-412?filter=-1
+http://code.tencent.com/gt.html
+http://itest.iflytek.com:8090/#
+https://github.com/NetEase/Emmagee
+https://github.com/google/battery-historian
+http://python.jobbole.com/81336/
+http://droidyue.com/blog/2016/04/04/set-shadowsocks-proxy-for-terminal/index.html
+https://app.zeplin.io/project/59cc56ed5abeeadb314b9d1f
+http://blog.csdn.net/u011315960/article/details/78365629
+https://bugly.qq.com/v2/crash-reporting/crashes/a703bdd7f1/1409?pid=1#
+https://app.zeplin.io/project/595dc6e28081fa59760f8de9
+https://test.phicomm.com:20011/rungroup/swagger-ui.html#!/user-controller/getRongCloudTokenUsingGET
+https://developer.rongcloud.cn/apitool/4VdArLnSwObHLVZ46Ww=
+http://172.17.245.55:8080/workspace/myWorkspace.do?projectId=6#72
+https://test.phicomm.com:20011/moments/swagger-ui.html
+http://tool.oschina.net/hexconvert/
+
+
+http://www.codekk.com/about
+http://blog.csdn.net/sinat_25957705/article/details/72369565
+http://www.jianshu.com/p/91fc8305b41a
+http://blog.csdn.net/yulong0809/article/details/58041467
+http://blog.csdn.net/yulong0809/article/details/59113935
+http://blog.csdn.net/luoshengyang/article/details/6685853
 
 
 

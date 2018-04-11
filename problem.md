@@ -59,6 +59,9 @@ Android Studio -> Monitors -> Memory
 在第二个TextView中layout_constraintTop_toBottomOf的值需要写成带有“+”号的资源，否则可能出先找不到资源的情况
 在第三个TextView中layout_constraintTop_toBottomOf的值可以省掉“+”号，在它上面已经定义了
 
+# ARouter调试出现类文件找不到
+通过Instant Run生成的apk可能不全，特别是使用apt生成过文件的情况下
+
 
 
 

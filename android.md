@@ -26,3 +26,6 @@ https://www.cnblogs.com/andy-loong/p/6800368.html
 
 # apk
 apk 打包  安装  运行
+
+# 可kill java相关进程，用户释放Android Studio所有资源
+sudo pkill java

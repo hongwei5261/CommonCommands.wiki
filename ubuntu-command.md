@@ -26,3 +26,10 @@ find . -name *.txt
 # ssh远程登陆
 ssh name@remoteserver -p 2222
 sudo scp -p 22322 rdadmin@172.16.99.189:/home/rdadmin/bin/repo .
+
+# 截长图
+使用Firefox(ubuntu自带浏览器)
+shift+F2
+打开dev控制台
+输入下面的指令来截取整个网页
+screenshot fileName --fullpage

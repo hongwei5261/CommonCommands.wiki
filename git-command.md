@@ -16,6 +16,10 @@ git add . 或者 git add xxx.java
 git commit （跳转的添加提交记录的页面）或者git commit -m "init xxx" 直接提交
 git push origin master 有些情况是git push origin HEAD:refs/for/master
 
+**暂存修改**
+git stash save -a "message"  将当前修改暂存
+对应命令git stash pop或者git stash pop stash@{x},x出现使用git stash list
+
 # merge
 git merge dev // 将dev分支合并到当前分支
 
