@@ -29,3 +29,19 @@ apk 打包  安装  运行
 
 # 可kill java相关进程，用户释放Android Studio所有资源
 sudo pkill java
+
+# gradle 命令
+./gradlew build upload // 编译 上传
+
+# 查询gradle依赖关系
+./../gradlew dependencies
+./gradlew -q :IM:dependencies --configuration releaseRuntimeClasspath
+
+# 编译并上传
+./gradlew :PhiHibeaver:build :PhiHibeaver:uploadArchives
+
+# 清除Android相关进程
+sudo pkill java
+
+# Android栈查看 
+adb shell dumpsys activity

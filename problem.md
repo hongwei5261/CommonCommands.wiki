@@ -62,6 +62,29 @@ Android Studio -> Monitors -> Memory
 # ARouter调试出现类文件找不到
 通过Instant Run生成的apk可能不全，特别是使用apt生成过文件的情况下
 
+# Unable to merge dex
+1.引用implementation "com.android.support:multidex:1.0.2" 并配置multiDexEnabled true
+2.引用包重复
+
+# TabLayout里面TabItem左右默认有一个padding
+获取TabItem的父View，对它的父类设置padding
+tabView.setPadding(0,0,0,0);
+
+# Arouter在Fragment中不支持startActivityForResult
+
+# RecyclerView复用图片显示错乱问题
+public void onViewRecycled(BaseViewHolder holder) {
+        ImageView imageView = holder.getView(R.id.conversation_img);
+        if (imageView != null) {
+            Glide.clear(imageView);
+        }
+    }
+
+
+# 通过注解解决友盟统计问题
+
+
+
 
 
 

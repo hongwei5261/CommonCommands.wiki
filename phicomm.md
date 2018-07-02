@@ -50,6 +50,11 @@ gerrit:SmartHealthApp
 ssh://gerrit/phicomm/zeroscreen
 
 
+# qa黄玉通账号
+18221953405
+hyt123456
+
+
 
 
 http://bug.feixun.com.cn:8090/pages/viewpage.action?pageId=20646386

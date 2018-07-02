@@ -66,6 +66,21 @@ public static final String ROUTER_REFRESH_GROUP_USER_CACHE = "refresh_group_user
 
 
 
+优化原则
+1.出一份代码规范，资源名，布局id，代码变量属性等，不符合规范的全部修改掉
+2.严格按照一种模式，MVP或者mvvm等
+3.尽量使用butterknife，代码比较简洁
+4.不使用其他模块的资源，common除外
+5.尽量少注释代码，不是下次一定要用的代码直接删除
+6.使用公共布局，如只有一个recyclerview的文件
+
+
+
+baseui
+公共titile；公共分割线
+
+
+问产品，状态栏颜色
 
 
 
@@ -75,15 +90,4 @@ public static final String ROUTER_REFRESH_GROUP_USER_CACHE = "refresh_group_user
 
 
 
-public void setNotificationQuietHours(final String startTime, final int spanMinutes, RongIMClient.OperationCallback callback) {
-        if(!TextUtils.isEmpty(startTime) && spanMinutes > 0 && spanMinutes < 1440) {
-                              ......
-        } else {
-            RLog.e("RongIMClient", "startTime, spanMinutes 或 spanMinutes 参数异常。");
-            if(callback != null) {
-                callback.onError(RongIMClient.ErrorCode.PARAMETER_ERROR);
-            }
-
-        }
-    }
 
